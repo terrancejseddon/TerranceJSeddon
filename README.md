@@ -21,19 +21,20 @@ I specialize in turning complex event telemetry and legacy reporting into tested
 
 ### Core Stack
 - **SQL & Warehouses:** PostgreSQL, Amazon Redshift, Amazon Aurora, Vertica, Databricks SQL, Spark SQL, MySQL, DuckDB
-- **Pipelines & Infrastructure:** Apache Airflow, AWS, PySpark, ETL Optimization, Data Modeling & Governance, Git/GitHub Actions
+- **Analytics Engineering & Pipelines:** dbt Core, Apache Airflow, Docker, AWS, PySpark, ETL Optimization, Data Modeling & Governance, GitHub Actions CI
 - **Python & Experimentation:** pandas, NumPy, SciPy, scikit-learn, CUPED & Permutation Testing, pytest, Selenium, BeautifulSoup
 - **BI & Visualization:** Tableau, Looker, Plotly, Seaborn, Bokeh, Jupyter, Quarto
 
 ---
 
-### Featured Portfolio Projects *(Building Now)*
+### Featured Portfolio Projects
 
-1. **Subscription & Telemetry Analytics Warehouse** *(dbt Core • DuckDB/PostgreSQL • Dockerized Airflow • Tableau Public)*  
-   End-to-end ELT pipeline modeling raw product event streams and subscriptions into Kimball star schemas, SCD Type 2 snapshots, automated data quality tests, CI/CD, and executive retention/revenue dashboards.
-2. **Product Experimentation & Churn Modeling Case Study** *(Python • SQL • SciPy • scikit-learn • Quarto)*  
-   Full A/B test readout (power analysis, SRM validation, CUPED variance reduction, segmented lift) paired with interpretable churn/LTV modeling (SHAP) and a 1-page executive decision memo.
-3. **Telemetry Schema & Taxonomy Drift Auditor** *(Python CLI • pytest • GitHub Actions)*  
+1. **[Subscription & Telemetry Analytics Warehouse](https://github.com/TerranceJSeddon/subscription-analytics-warehouse)** *(Live · dbt Core • DuckDB • Dockerized Airflow • GitHub Actions CI • Tableau Public)*  
+   End-to-end B2C ELT pipeline ingesting 188,460 messy raw rows across 6 injected production failure modes into Kimball star-schema marts, SCD Type 2 subscription history, incremental 3-day lookback events, `84/84` passing dbt data & financial reconciliation checks, and a serialized Dockerized Airflow DAG.  
+   [GitHub Repo](https://github.com/TerranceJSeddon/subscription-analytics-warehouse) · [Case Study](https://terrancejseddon.github.io/projects/subscription-analytics-warehouse.html) · [Interactive Tableau Dashboard](https://public.tableau.com/app/profile/terrance.seddon/viz/PulseStreamB2CSubscriptionTelemetryExecutiveDashboard/PulseStreamExecutiveDashboard)
+2. **Product Experimentation & Churn Modeling Case Study** *(In Progress · Python • DuckDB SQL • SciPy • scikit-learn • Quarto)*  
+   Point-in-time SQL churn feature store and calibrated out-of-time churn modeling tied to decile ROI targeting, paired with a 2×2 factorial experiment engine (segmented SRM detection, CUPED variance reduction, permutation tests, and contribution-margin guardrails).
+3. **Telemetry Schema & Taxonomy Drift Auditor** *(Planned · Python CLI • pytest • GitHub Actions)*  
    Automated schema contract validator that checks incoming event telemetry against documented tracking specs to catch broken fields before they corrupt downstream marts and BI.
 
 ---
